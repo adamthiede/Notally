@@ -7,14 +7,14 @@
         android:fillColor="#00000000"
         android:pathData="M34,34 L74,34 L74,74 L34,74 Z"
         android:strokeColor="#000000"
-        android:strokeWidth="4" />
+        android:strokeWidth="2" />
     <path
         android:fillColor="#000000"
-        android:pathData="M42,46 L66,46 L66,49 L42,49 Z" />
+        android:pathData="M42,46.5 L66,46.5 L66,48 L42,48 Z" />
     <path
         android:fillColor="#000000"
-        android:pathData="M42,54 L66,54 L66,57 L42,57 Z" />
+        android:pathData="M42,54.5 L66,54.5 L66,56 L42,56 Z" />
     <path
         android:fillColor="#000000"
-        android:pathData="M42,62 L58,62 L58,65 L42,65 Z" />
+        android:pathData="M42,62.5 L58,62.5 L58,64 L42,64 Z" />
 </vector>
